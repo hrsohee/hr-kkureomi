@@ -1,6 +1,6 @@
 {
- "asOf": ["2026년 11월 23일 기준", "As of Nov 23, 2026"],
- "updated": "2026-11-23",
+ "asOf": ["2026년 11월 30일 기준", "As of Nov 30, 2026"],
+ "updated": "2026-11-30",
  "cats": {
   "plan": [
    {"t": ["유럽 기업, AI로 인한 감원 2배", "AI Job Cuts Double in Europe"],
@@ -33,6 +33,9 @@
     "added": "2026-11-16"}
   ],
   "recruit": [
+   {"t": ["AI 지원서 탓에 진짜 지원자도 탈락", "Fake AI Applications Hurt Real Candidates"],
+    "b": ["그린하우스가 5개국 채용 담당자·면접관 약 1,350명을 조사한 결과, 미국 기업의 90%가 가짜나 AI가 쓴 지원서로 보여 실제 지원자를 떨어뜨렸을 수 있다고 답했습니다. 86%는 이 때문에 채용 절차를 바꿨고, 그중 57%는 사람 면접을 한 번 더 넣어 채용이 느려졌습니다.", "Greenhouse asked about 1,350 recruiters and hiring managers in 5 countries. 90% of US employers said they may have rejected real people because applications looked fake or AI-made. 86% changed their hiring process, and 57% of them added another human interview, so hiring got slower."],
+    "src": {"name": "HR Dive (2026.11.19)", "url": "https://www.hrdive.com/news/job-candidates-ai-usage-is-obscuring-their-viability-report-finds/875232/"}, "added": "2026-11-30"},
    {"t": ["채용 역량 1/3은 '사내 인재'로", "One-Third of Recruiting Goes Inside"],
     "b": ["가트너는 HR이 채용 역량의 3분의 1을 사내 인재 이동에 돌리게 될 것이라고 봤습니다. 밖에서만 찾지 말고, 지금 직원 중 새 역할을 해낼 잠재력이 있는 사람을 찾으라는 뜻입니다. 이를 위해 '지금 가진 스킬'보다 '성장 가능성'을 보고 뽑으라고 조언했습니다.", "Gartner says HR will turn one-third of its recruiting work toward moving people inside the company. Don't only look outside; find current employees who can grow into new roles. Gartner advises hiring for skill potential, not only current skills."],
     "src": {"name": "IT-Online (Gartner, 2026.11.16)", "url": "https://it-online.co.za/2026/11/16/four-key-trends-shaping-organisational-talent-strategies/"}, "added": "2026-11-23"},
@@ -69,6 +72,22 @@
     "src": {"name": "Mercer", "url": "https://www.mercer.com/en-us/about/newsroom/us-employers-stick-with-moderate-pay-increases-for-2027/"}, "added": "2026-11-16"}
   ],
   "ops": [
+   {"t": ["공공기관 청년고용 5%로? (논의 중)", "Youth Hiring Quota to 5%? (Not Final)"],
+    "b": ["공공기관·지방공기업의 청년 의무고용 비율을 3%에서 5%로 올리는 청년고용촉진 특별법 개정안들이 11월 26일 국회 고용노동법안소위 심사에 올랐습니다(논의 중, 통과 안 됨). 현행 제도는 올해 12월 31일 끝나게 되어 있어 연장 여부도 함께 논의됩니다. 정년 연장과 짝을 이루는 '세대 상생' 대책으로도 거론됩니다.", "Bills to raise the youth hiring quota at public institutions from 3% to 5% were reviewed by a National Assembly labor subcommittee on November 26. They have not passed. The current rule ends on December 31 this year, so extending it is also being discussed. Some see it as a partner to the retirement-age plan, to help both generations."],
+    "src": {"name": "매일노동뉴스 (2026.11.26)", "url": "https://www.labortoday.co.kr/news/articleView.html?idxno=237930"},
+    "debate": {
+     "q": ["공공기관 청년 의무고용, 5%로 늘려야 할까?", "Should the youth hiring quota at public institutions rise to 5%?"],
+     "turns": [
+      {"s": "pro", "t": ["청년들이 첫 일자리를 찾기가 점점 어려워지고 있어요. 공공기관이 먼저 비율을 높이면 청년에게 확실한 기회가 생겨요.", "It is getting harder for young people to find a first job. If public institutions raise the quota first, young people get real chances."]},
+      {"s": "con", "t": ["비율을 법으로 정하면 꼭 필요하지 않은 자리까지 만들 수 있어요. 늘어난 인건비도 결국 세금으로 내야 해요.", "If the law sets a quota, institutions may create jobs they don't really need. The extra cost is paid with taxes in the end."]},
+      {"s": "pro", "t": ["정년을 늘리면 청년 자리가 줄어든다는 걱정이 많아요. 청년 고용 비율을 함께 올리면 두 세대 사이의 균형을 맞출 수 있어요.", "Many people worry that a later retirement age means fewer jobs for the young. Raising the youth quota at the same time keeps a balance between generations."]},
+      {"s": "con", "t": ["숫자만 맞추려고 짧은 계약직 같은 질 낮은 일자리로 채울 수도 있어요. 비율보다 일자리의 질이 더 중요해요.", "To hit the number, they might use short contracts or low-quality jobs. Job quality matters more than the number."]},
+      {"s": "pro", "t": ["그건 어떤 일자리를 인정할지 기준을 엄격하게 정하면 보완할 수 있어요. 민간 기업에도 좋은 신호가 될 거예요.", "That can be fixed with strict rules on which jobs count. It also sends a good signal to private companies."]},
+      {"s": "con", "t": ["취지는 이해해요. 다만 기관마다 사정이 다르니, 모두 똑같이 5%보다 기관별로 유연한 목표를 두는 방법도 고민해야 해요.", "I understand the goal. But every institution is different, so instead of one 5% rule for all, we could set flexible targets for each."]}
+     ],
+     "wrap": ["생각해 볼 질문: 정년 연장과 청년 채용을 함께 이루려면, HR은 무엇을 준비해야 할까요?", "Think about it: What should HR prepare to support both a later retirement age and more youth hiring?"]
+    },
+    "added": "2026-11-30"},
    {"t": ["주 4.5일제 시범, 이직률이 줄었다", "4.5-Day Week Trial Cut Turnover"],
     "b": ["11월 19일 정부 포럼에서 근로시간을 줄인 기업 사례가 공유됐습니다. 한 기업은 임금을 깎지 않고 주 35시간제를 도입해 이직률을 44%에서 16%로 낮췄습니다. 정부는 이런 중소기업에 1인당 연 최대 720만 원을 지원합니다(시범 사업, 법 제도 아님).", "At a government forum on November 19, companies shared how they cut working hours. One firm moved to a 35-hour week without cutting pay, and turnover fell from 44% to 16%. The government gives such small firms up to ₩7.2 million per worker a year. It is a pilot, not a law."],
     "src": {"name": "고용노동부 보도자료 (2026.11.19)", "url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20277"},
@@ -119,6 +138,9 @@
     "src": {"name": "뉴시스 (2026.7.10)", "url": "https://www.newsis.com/view/NISX20260710_0003703799"}, "added": "2026-11-16"}
   ],
   "talent": [
+   {"t": ["새 역할은 '내부 직원 재교육'으로", "Reskill Current Staff for New Roles"],
+    "b": ["익스프레스·해리스폴이 미국 채용 결정권자 1,006명을 조사한 결과, 76%가 곧 직원 재교육(리스킬링)을 할 계획이라고 답했습니다(2025년 봄 64%). 86%는 새로 생긴 역할에 기존 직원을 재교육하는 쪽을 선호했고, 92%는 신입의 '배우려는 의지'를 매우 중요하게 봤습니다.", "Express and The Harris Poll surveyed 1,006 US hiring decision-makers. 76% plan to reskill workers soon, up from 64% in spring 2025. 86% would rather retrain current staff for new roles, and 92% said a new hire's willingness to learn is very important."],
+    "src": {"name": "HR Dive (2026.11.25)", "url": "https://www.hrdive.com/news/employers-expect-new-hires-to-have-a-willingness-to-learn/875747/"}, "added": "2026-11-30"},
    {"t": ["퇴사 1위 이유는 '성장 기회 부족'", "No Growth Is the Top Reason to Quit"],
     "b": ["맥린앤컴퍼니(McLean & Co.) 조사에서 퇴사자의 43.4%가 '경력 개발 기회 부족'을 꼽아 퇴사 이유 1위였습니다. 입사자의 52.5%도 경력 기회 때문에 지원했다고 답했습니다. 육성 프로그램이 채용과 인재 유지 모두에 직접 영향을 준다는 뜻입니다.", "In a McLean & Co. survey, 43.4% of people who left their jobs said there were not enough chances to grow. That was the top reason. 52.5% of new hires also applied because of career chances. So development programs help both hiring and keeping people."],
     "src": {"name": "HR Dive (2026.11.20)", "url": "https://hrdive.com/news/career-development-top-reason-people-apply-for-and-leave-jobs/875351"}, "added": "2026-11-23"},
@@ -130,6 +152,9 @@
     "src": {"name": "Gartner 2027 HR Trends", "url": "https://www.gartner.com/en/human-resources/trends/top-priorities-for-hr-leaders"}, "added": "2026-11-16"}
   ],
   "design": [
+   {"t": ["AI 교육, 임원 78% vs 시급직 20%", "AI Training: 78% of Execs, 20% of Hourly Staff"],
+    "b": ["마시(Marsh)가 10개국 직원 6,700명을 조사한 결과, 최근 1년간 AI 교육을 받은 비율은 임원 78%, 신입 32%, 시급제 직원 20%로 큰 차이가 났습니다. AI를 꾸준히 쓰는 직원도 37%에 그쳤습니다. 교육을 기획할 때 현장 직원까지 대상을 넓혀야 한다는 신호입니다.", "Marsh surveyed 6,700 employees in 10 countries. In the past year, 78% of executives got AI training, but only 32% of entry-level staff and 20% of hourly workers did. Only 37% of employees use AI regularly. Training plans should reach frontline workers too."],
+    "src": {"name": "HR Dive (2026.11.20)", "url": "https://www.hrdive.com/news/executives-get-more-ai-training-than-other-workers-hurting-adoption/875395/"}, "added": "2026-11-30"},
    {"t": ["교육 과정 목록에서 'AI 기반 학습'으로", "From Course Catalogs to AI-Powered Learning"],
     "b": ["조시 버신(Josh Bersin) 연구에 따르면 기업들은 매년 4천억 달러 이상을 교육에 쓰지만, 74%는 새로운 AI 스킬 수요를 따라가지 못한다고 답했습니다. 연구는 정해진 과정 목록 대신, 필요할 때 AI가 맞춤 학습을 제공하는 방식으로 설계를 바꿔야 한다고 제안합니다.", "Josh Bersin's research says companies spend over $400 billion a year on training, but 74% still can't keep up with the need for new AI skills. It suggests moving from fixed course lists to AI that gives the right learning when people need it."],
     "src": {"name": "The Josh Bersin Company", "url": "https://joshbersin.com/2026/02/new-research-how-ai-transforms-400-billion-of-corporate-learning/"}, "added": "2026-11-16"},
@@ -146,6 +171,9 @@
     "src": {"name": "eLearning Industry", "url": "https://elearningindustry.com/fifty-three-percent-struggle-with-ai-what-is-ld-measuring"}, "added": "2026-11-16"}
   ],
   "culture": [
+   {"t": ["중소기업 청년 65%, 1년 내 퇴사 고민", "65% of Young SME Workers Think of Quitting"],
+    "b": ["대한상의 조사에서 중소기업 청년 재직자의 64.8%가 입사 1년 안에 퇴사를 고민하거나 결심했다고 답했습니다. 이유는 낮은 보상(41.8%)과 경직된 조직문화(30.4%)가 1·2위였습니다. 체계적인 온보딩 프로그램을 늘 운영하는 기업은 9.8%뿐이었습니다.", "In a Korea Chamber of Commerce survey, 64.8% of young workers at small and mid-sized firms thought about quitting, or decided to quit, in their first year. The top reasons were low pay (41.8%) and a rigid culture (30.4%). Only 9.8% of firms always run a full onboarding program."],
+    "src": {"name": "데일리안 (2026.11.22)", "url": "https://www.dailian.co.kr/news/view/1718096/%EC%9B%94%EA%B8%89-%EC%A0%81%EA%B3%A0-%EC%A1%B0%EC%A7%81%EB%AC%B8%ED%99%94-%EB%8B%B5%EB%8B%B5%EC%A4%91%EC%86%8C%EA%B8%B0%EC%97%85-%EC%B2%AD%EB%85%84-2026"}, "added": "2026-11-30"},
    {"t": ["관리자 몰입도 하락이 문화를 흔든다", "Falling Manager Engagement Hurts Culture"],
     "b": ["갤럽의 2026 글로벌 직장 보고서에서 전 세계 직원 몰입도는 20%로 5년 만에 가장 낮았습니다. 특히 관리자 몰입도가 1년 만에 27%에서 22%로 떨어진 것이 주된 원인으로 꼽혔습니다. 조직이 납작해지고 관리자 한 명이 맡는 인원이 늘어난 영향도 있습니다.", "Gallup's 2026 global report says only 20% of employees are engaged, the lowest in 5 years. The main reason is managers: their engagement fell from 27% to 22% in one year. Flatter companies and bigger teams per manager are part of the cause."],
     "src": {"name": "HCAMag", "url": "https://www.hcamag.com/au/news/general/global-employee-engagement-slumps-to-5-year-low/571140"}, "added": "2026-11-16"},
