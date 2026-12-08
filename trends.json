@@ -1,8 +1,11 @@
 {
- "asOf": ["2026년 11월 30일 기준", "As of Nov 30, 2026"],
- "updated": "2026-11-30",
+ "asOf": ["2026년 12월 8일 기준", "As of Dec 8, 2026"],
+ "updated": "2026-12-08",
  "cats": {
   "plan": [
+   {"t": ["2027년 기업, 채용은 '현상 유지'", "2027 Hiring: Most Firms Hold Steady"],
+    "b": ["경총이 30인 이상 기업 203곳에 물었더니, 내년 채용을 올해 수준으로 유지하겠다는 곳이 44.7%로 가장 많았습니다(확대 29.3%, 축소 26.0%). 경영 기조도 현상유지 36.7%, 긴축 32.0%로 조심스러운 분위기입니다. AI를 도입한 회사는 53.7%로 1년 새 4.8%p 늘었습니다.", "The Korea Enterprises Federation asked 203 companies about next year. The most common hiring plan was to keep it the same as this year (44.7%). 29.3% will hire more, and 26.0% will hire less. Many firms plan to stay the same or cut costs. 53.7% of companies now use AI, up 4.8 points from last year."],
+    "src": {"name": "EBN · 경총 2027 경영전망 조사 (2026.12.1)", "url": "https://www.ebn.co.kr/news/articleView.html?idxno=1733585"}, "added": "2026-12-08"},
    {"t": ["유럽 기업, AI로 인한 감원 2배", "AI Job Cuts Double in Europe"],
     "b": ["리틀러(Littler)가 유럽의 경영진·HR 리더 약 500명을 조사한 결과, AI 때문에 인력을 줄였다는 기업이 1년 새 13%에서 28%로 늘었습니다. AI 때문에 채용을 줄였다는 곳도 32%였습니다. 인력계획에 AI가 일자리에 주는 영향을 함께 넣어야 한다는 신호입니다.", "Littler asked about 500 business and HR leaders in Europe. Companies that cut jobs because of AI rose from 13% to 28% in one year. 32% said they hired fewer people because of AI. Workforce plans now need to include how AI changes jobs."],
     "src": {"name": "Littler 2026 유럽 고용주 조사 (EACCNY, 2026.11.20)", "url": "https://eaccny.com/news/member-news/littler-2026-european-employer-survey-ai-reshapes-workforces-as-eu-rules-slip/"}, "added": "2026-11-23"},
@@ -72,6 +75,9 @@
     "src": {"name": "Mercer", "url": "https://www.mercer.com/en-us/about/newsroom/us-employers-stick-with-moderate-pay-increases-for-2027/"}, "added": "2026-11-16"}
   ],
   "ops": [
+   {"t": ["'노동감독관' 시대 시작 (시행)", "Labor Inspector Act Takes Effect"],
+    "b": ["「노동감독관 직무집행법」이 2026년 12월 8일부터 시행돼, '근로감독관'의 이름이 '노동감독관'으로 바뀌었습니다(확정·시행). 지방정부도 권한을 위임받아 30인 미만 사업장을 예방 중심으로 감독하고, 시정하지 않으면 과태료·사법조치를 합니다. 먼저 5개 지방정부 감독관 30명이 내년 4월까지 332곳을 점검합니다.", "A new law for labor inspectors started on Dec 8, 2026. Their name changes from 'work inspector' to 'labor inspector.' Local governments can now check workplaces with fewer than 30 workers, with a focus on prevention. If a company does not fix problems, it can get fines or legal action. First, 30 local inspectors in 5 regions will check 332 workplaces by April 2027."],
+    "src": {"name": "환경일보 · 고용노동부 발표 (2026.12.7)", "url": "https://www.hkbs.co.kr/news/articleView.html?idxno=840485"}, "added": "2026-12-08"},
    {"t": ["공공기관 청년고용 5%로? (논의 중)", "Youth Hiring Quota to 5%? (Not Final)"],
     "b": ["공공기관·지방공기업의 청년 의무고용 비율을 3%에서 5%로 올리는 청년고용촉진 특별법 개정안들이 11월 26일 국회 고용노동법안소위 심사에 올랐습니다(논의 중, 통과 안 됨). 현행 제도는 올해 12월 31일 끝나게 되어 있어 연장 여부도 함께 논의됩니다. 정년 연장과 짝을 이루는 '세대 상생' 대책으로도 거론됩니다.", "Bills to raise the youth hiring quota at public institutions from 3% to 5% were reviewed by a National Assembly labor subcommittee on November 26. They have not passed. The current rule ends on December 31 this year, so extending it is also being discussed. Some see it as a partner to the retirement-age plan, to help both generations."],
     "src": {"name": "매일노동뉴스 (2026.11.26)", "url": "https://www.labortoday.co.kr/news/articleView.html?idxno=237930"},
@@ -171,6 +177,9 @@
     "src": {"name": "eLearning Industry", "url": "https://elearningindustry.com/fifty-three-percent-struggle-with-ai-what-is-ld-measuring"}, "added": "2026-11-16"}
   ],
   "culture": [
+   {"t": ["조직문화 57.5점, 상사·실무자 온도차", "Culture Score 57.5: Bosses vs Staff Gap"],
+    "b": ["직장갑질119가 직장인 1,000명에게 조직문화를 평가하게 했더니 평균 57.5점이었고, 25개 항목 중 18개가 60점 이하였습니다. '상명하복' 항목은 상위관리자 69.5점, 중간관리자 52.9점으로 직급에 따라 느끼는 문화가 크게 달랐습니다.", "Workplace Gapjil 119 asked 1,000 workers to rate their work culture. The average score was 57.5 out of 100. 18 of 25 items scored 60 or lower. On 'top-down orders,' senior managers gave 69.5 points, but middle managers gave only 52.9. People at different levels see the same culture very differently."],
+    "src": {"name": "경기일보 (2026.12.6)", "url": "https://www.kyeonggi.com/article/20261206580172"}, "added": "2026-12-08"},
    {"t": ["중소기업 청년 65%, 1년 내 퇴사 고민", "65% of Young SME Workers Think of Quitting"],
     "b": ["대한상의 조사에서 중소기업 청년 재직자의 64.8%가 입사 1년 안에 퇴사를 고민하거나 결심했다고 답했습니다. 이유는 낮은 보상(41.8%)과 경직된 조직문화(30.4%)가 1·2위였습니다. 체계적인 온보딩 프로그램을 늘 운영하는 기업은 9.8%뿐이었습니다.", "In a Korea Chamber of Commerce survey, 64.8% of young workers at small and mid-sized firms thought about quitting, or decided to quit, in their first year. The top reasons were low pay (41.8%) and a rigid culture (30.4%). Only 9.8% of firms always run a full onboarding program."],
     "src": {"name": "데일리안 (2026.11.22)", "url": "https://www.dailian.co.kr/news/view/1718096/%EC%9B%94%EA%B8%89-%EC%A0%81%EA%B3%A0-%EC%A1%B0%EC%A7%81%EB%AC%B8%ED%99%94-%EB%8B%B5%EB%8B%B5%EC%A4%91%EC%86%8C%EA%B8%B0%EC%97%85-%EC%B2%AD%EB%85%84-2026"}, "added": "2026-11-30"},
