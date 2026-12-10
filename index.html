@@ -910,7 +910,7 @@ function renderFavList(){
     return;
   }
   view.innerHTML = `<div class="intro"><h1>${esc(L(UI.favsTitle))}</h1><p>${esc(L(UI.favSub))}</p></div>${tabs}${body}`;
-  view.querySelectorAll(".favlist .hit").forEach(b=>b.onclick=()=>{ location.hash=`favs-${+b.dataset.n+1}`; });
+  view.querySelectorAll(".favlist .hit").forEach(b=>b.onclick=()=>nav(`favs-${+b.dataset.n+1}`));
   view.querySelectorAll("[data-ft]").forEach(b=>b.onclick=()=>{ favTab=b.dataset.ft; renderFavList(); });
 }
 function renderFavDeck(){
@@ -988,11 +988,11 @@ fetch("trends.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(applyTr
 function step(d){
   if(state.area==="favs"){
     const j=state.i+d; if(j<0||j>=favEntries().length) return;
-    location.hash=`favs-${j+1}`; return;
+    nav(`favs-${j+1}`, true); return;   // paging swaps the card, it adds no back step
   }
   const n = kindItems(DATA[state.area].cats.find(c=>c.id===state.cat),state.kind).length;
   const j = state.i + d; if(j<0||j>=n) return;
-  go(state.area,state.kind,state.cat,j);
+  go(state.area,state.kind,state.cat,j,true);
 }
 
 /* ---------- Pixel art ----------
@@ -1237,14 +1237,30 @@ function renderQuiz(){
   }
 }
 
-/* Hash routing: #hrm, #hrm-term, #hrm-trend-recruit-2, #quiz */
-function go(area,kind,cat,i){
+/* Hash routing: #hrm, #hrm-term, #hrm-trend-recruit-2, #quiz
+   History keeps one entry per level (home → HRM → 용어 → a card), so the phone's back gesture and
+   the app's back button both go up one level. Flipping cards with < > replaces the entry instead of adding one. */
+function go(area,kind,cat,i,replace){
   const h = !area ? "" : !kind ? area : !cat ? `${area}-${kind}` : `${area}-${kind}-${cat}-${(i||0)+1}`;
-  if(location.hash.slice(1)===h){ read(); return; }
-  location.hash = h;
+  nav(h, replace);
 }
+function nav(h, replace){
+  const url = h ? "#"+h : location.pathname+location.search;
+  if(replace) history.replaceState(history.state, "", url);
+  else if(location.hash.slice(1)!==h) history.pushState({from:location.hash.slice(1)}, "", url);
+  read();
+}
+// the screen one level up from where we are
+function parentHash(){
+  if(state.area==="favs" && state.cat) return "favs";
+  if(state.cat) return `${state.area}-${state.kind}`;
+  if(state.kind) return state.area;
+  return "";
+}
+let lastRead = null;
 function read(){
   const h = location.hash.slice(1);
+  lastRead = h;
   const m = h.match(/^(hrm|hrd)(?:-(term|trend)(?:-([a-z]+)-(\d+))?)?$/);
   const prev = state.area;
   state.area=null; state.kind=null; state.cat=null; state.i=0;
@@ -1265,9 +1281,17 @@ function read(){
   }
   render(); window.scrollTo(0,0);
 }
-window.addEventListener("hashchange",read);
+// phone back gesture / browser back (popstate), or a hash typed by hand (hashchange): read once per change
+const onHistory = () => { if(location.hash.slice(1)!==lastRead) read(); };
+window.addEventListener("popstate",onHistory);
+window.addEventListener("hashchange",onHistory);
 
-$("#back").onclick=()=>{ if(state.cat) go(state.area,state.kind); else if(state.kind) go(state.area); else go(null); };
+$("#back").onclick=()=>{
+  const up = parentHash();
+  // came here from the parent screen → step back through history; otherwise (search jump, opened by link) replace with the parent
+  if(history.state && history.state.from===up) history.back();
+  else nav(up, true);
+};
 $("#lang").onclick=()=>{ lang=1-lang; try{localStorage.setItem("hrp-lang",lang?"en":"ko")}catch(e){} render(); };
 $("#back").innerHTML=pxIcon(ICON.left);
 $("#find").innerHTML=pxIcon(ICON.glass);
