@@ -1,8 +1,11 @@
 {
- "asOf": ["2026년 12월 8일 기준", "As of Dec 8, 2026"],
- "updated": "2026-12-08",
+ "asOf": ["2026년 12월 14일 기준", "As of Dec 14, 2026"],
+ "updated": "2026-12-14",
  "cats": {
   "plan": [
+   {"t": ["AI 도입, HR 일이 먼저 늘어난다", "AI Adds HR Work First"],
+    "b": ["맥린앤컴퍼니의 2027 HR 트렌드 보고서(응답자 약 1,000명)는 AI를 도입하면 HR의 일이 처음에는 오히려 늘어난다고 봤습니다. 업무 점검, 데이터 준비, 규칙 만들기, 직원 교육이 먼저 필요하기 때문입니다. AI 도입을 '남는 시간에 하는 일'이 아니라 인력과 시간을 배정한 정식 프로젝트로 계획하라고 조언합니다.", "McLean & Co.'s 2027 HR trends report had about 1,000 survey answers. It says AI will add to HR's work at first. HR must check its processes, prepare data, set rules and train people. So plan AI as a real project, with its own time and people."],
+    "src": {"name": "HR Dive · McLean & Co. 2027 HR 트렌드 (2026.12.10)", "url": "https://www.hrdive.com/news/hr-should-expect-capacity-to-dip-as-it-implements-ai-research-says/877018/"}, "added": "2026-12-14"},
    {"t": ["2027년 기업, 채용은 '현상 유지'", "2027 Hiring: Most Firms Hold Steady"],
     "b": ["경총이 30인 이상 기업 203곳에 물었더니, 내년 채용을 올해 수준으로 유지하겠다는 곳이 44.7%로 가장 많았습니다(확대 29.3%, 축소 26.0%). 경영 기조도 현상유지 36.7%, 긴축 32.0%로 조심스러운 분위기입니다. AI를 도입한 회사는 53.7%로 1년 새 4.8%p 늘었습니다.", "The Korea Enterprises Federation asked 203 companies about next year. The most common hiring plan was to keep it the same as this year (44.7%). 29.3% will hire more, and 26.0% will hire less. Many firms plan to stay the same or cut costs. 53.7% of companies now use AI, up 4.8 points from last year."],
     "src": {"name": "EBN · 경총 2027 경영전망 조사 (2026.12.1)", "url": "https://www.ebn.co.kr/news/articleView.html?idxno=1733585"}, "added": "2026-12-08"},
@@ -36,6 +39,10 @@
     "added": "2026-11-16"}
   ],
   "recruit": [
+   {"t": ["채용플랫폼, 구인광고 검증 의무 (시행)", "Job Sites Must Check Job Ads"],
+    "b": ["개정 「직업안정법」이 2026년 12월 10일부터 시행됐습니다(확정·시행). 온라인 채용플랫폼은 광고를 올리기 전에 구인 기업의 신원과 임금 등이 사실인지 확인하고, 올린 뒤에도 살펴봐야 합니다. 정부는 거짓 구인광고의 수정·게시중지·삭제를 명령할 수 있습니다.", "A changed job-ad law started on December 10, 2026 (in force). Online job sites must check the employer's identity and facts such as pay before they post an ad. They must keep checking after it is posted. The government can order false ads to be fixed, stopped or deleted."],
+    "src": {"name": "환경일보 · 고용노동부 발표 (2026.12.11)", "url": "https://www.hkbs.co.kr/news/articleView.html?idxno=840896"},
+    "related": [{"name": "헤럴드경제 · 의심광고 4,342건 (12.10)", "url": "https://biz.heraldcorp.com/article/10965179"}], "added": "2026-12-14"},
    {"t": ["AI 지원서 탓에 진짜 지원자도 탈락", "Fake AI Applications Hurt Real Candidates"],
     "b": ["그린하우스가 5개국 채용 담당자·면접관 약 1,350명을 조사한 결과, 미국 기업의 90%가 가짜나 AI가 쓴 지원서로 보여 실제 지원자를 떨어뜨렸을 수 있다고 답했습니다. 86%는 이 때문에 채용 절차를 바꿨고, 그중 57%는 사람 면접을 한 번 더 넣어 채용이 느려졌습니다.", "Greenhouse asked about 1,350 recruiters and hiring managers in 5 countries. 90% of US employers said they may have rejected real people because applications looked fake or AI-made. 86% changed their hiring process, and 57% of them added another human interview, so hiring got slower."],
     "src": {"name": "HR Dive (2026.11.19)", "url": "https://www.hrdive.com/news/job-candidates-ai-usage-is-obscuring-their-viability-report-finds/875232/"}, "added": "2026-11-30"},
@@ -56,6 +63,9 @@
     "src": {"name": "SHRM", "url": "https://www.shrm.org/mena/topics-tools/news/talent-acquisition/ai-reshaping-recruiter-skills-training"}, "added": "2026-11-16"}
   ],
   "eval": [
+   {"t": ["AI로 한 일, 평가 기준이 없다", "No Clear Rules for Rating AI Work"],
+    "b": ["퍼폼야드(PerformYard)가 미국 성인 1,000명을 조사한 결과, AI를 써서 한 일이 어떻게 평가됐는지 명확한 피드백을 받은 사람은 12%뿐이었습니다. 30%는 회사가 AI 사용 기준을 알려주지 않았다고 답했습니다. 평가 시즌 전에 기준부터 정하라는 조언입니다(평가 솔루션 회사의 조사이므로 참고용).", "PerformYard asked 1,000 adults in the U.S. Only 12% got clear feedback on how their AI-assisted work was rated. 30% said their employer did not explain what it expects about AI use. Set clear rules before review season. (This company sells review software, so use the data with care.)"],
+    "src": {"name": "PerformYard 보도자료 (2026.12.8)", "url": "https://www.prweb.com/releases/performyard-survey-explores-how-ai-assisted-work-should-be-evaluated-in-performance-reviews-302960208.html"}, "added": "2026-12-14"},
    {"t": ["AI 시대, 평가는 더 '사람답게'", "Keep Performance Reviews Human"],
     "b": ["가트너는 AI가 성과관리에 들어오면서 피드백은 빨라지지만, 자동화에 너무 기대면 맥락과 공정함이 사라질 수 있다고 경고했습니다. 평가를 규정 준수 중심에서 사람 중심으로 바꾸고, 직원의 목표·성장 계획과 연결하라고 권했습니다.", "Gartner says AI makes feedback faster in performance management. But too much automation can lose context and fairness. It suggests making reviews about people, not rules, and linking them to each employee's goals and growth plans."],
     "src": {"name": "IT-Online (Gartner, 2026.11.16)", "url": "https://it-online.co.za/2026/11/16/four-key-trends-shaping-organisational-talent-strategies/"}, "added": "2026-11-23"},
@@ -75,6 +85,24 @@
     "src": {"name": "Mercer", "url": "https://www.mercer.com/en-us/about/newsroom/us-employers-stick-with-moderate-pay-increases-for-2027/"}, "added": "2026-11-16"}
   ],
   "ops": [
+   {"t": ["4시간 근무, 휴게 없이 퇴근 (시행)", "4-Hour Day: Skip the Break"],
+    "b": ["개정 근로기준법이 2026년 12월 10일부터 시행돼, 하루 4시간 일하는 날 노동자가 직접 요청하면 30분 휴게 없이 바로 퇴근할 수 있습니다(확정·시행). 반차를 써서 4시간만 일하는 날도 해당됩니다. 회사가 마음대로 휴게를 뺄 수는 없고, 4시간을 넘겨 일하면 휴게를 줘야 합니다.", "A changed labor law started on December 10, 2026 (in force). If you work just 4 hours in a day, you can ask to skip the 30-minute break and go home. This also covers half-day leave. The company cannot remove the break on its own. If you work more than 4 hours, you must get a break."],
+    "src": {"name": "고용노동부 발표 · KDI 경제정보센터 (2026.12.9)", "url": "https://eiec.kdi.re.kr/policy/materialView.do?num=291054"},
+    "related": [{"name": "법률신문 · 기업 대응 방안 (6.11)", "url": "https://www.lawtimes.co.kr/news/articleView.html?idxno=221899"}], "added": "2026-12-14"},
+   {"t": ["업무상 질병 추정제 소위 통과 (논의 중)", "Work Illness Bill Moves Forward"],
+    "b": ["일하면서 유해·위험요인에 상당 기간 노출돼 정해진 질병에 걸리면 산재로 추정하는 산재보험법 개정안이 12월 8일 국회 소위를 통과했습니다. 아직 상임위 전체회의, 법사위, 본회의가 남아 있습니다(논의 중, 확정 아님). 지금은 일부 질병에만 고시와 지침으로 적용하고 있습니다.", "A bill passed a small committee in the National Assembly on December 8. If a worker faces harmful conditions for a long time and gets a listed illness, it would be treated as work-related. It still needs more votes, so it is not law yet. Today, this rule covers only some illnesses through government guidelines."],
+    "src": {"name": "안전저널 (2026.12.9)", "url": "https://www.anjunj.com/news/articleView.html?idxno=51098"},
+    "related": [{"name": "파이낸셜뉴스 · 경총 입장 (12.9)", "url": "https://www.fnnews.com/news/202612091202548856"}, {"name": "한국경제 · 기업 부담 우려 (12.12)", "url": "https://www.hankyung.com/article/2026121151001"}],
+    "debate": {"q": ["업무상 질병 추정제, 법으로 정해야 할까요?", "Should the law presume that some illnesses come from work?"],
+     "turns": [
+      {"s": "pro", "t": ["지금은 아픈 노동자나 유족이 일 때문에 병이 났다는 걸 직접 입증해야 해요. 의학 지식도 자료도 부족한 개인에게는 너무 어려운 일이에요.", "Today, sick workers or their families must prove that work caused the illness. That is very hard for one person without medical knowledge or data."]},
+      {"s": "con", "t": ["어려움은 이해해요. 하지만 병은 나이나 생활습관 때문에도 생겨요. 원인을 충분히 확인하지 않고 추정하면 판정이 공정하지 않을 수 있어요.", "I understand that. But illness can also come from age or daily habits. If we presume the cause without enough checking, decisions may be unfair."]},
+      {"s": "pro", "t": ["아무 병이나 인정하자는 게 아니에요. 대상 질병은 대통령령으로 정하고, 유해요인에 상당 기간 노출된 경우에만 적용돼요.", "It would not cover every illness. A government decree would list the illnesses, and the worker must have faced the harm for a long time."]},
+      {"s": "con", "t": ["그래도 회사가 반박할 수 있는 절차가 법안에 분명하지 않다고 경총은 지적해요. 추정을 넣으려면 반증 절차도 함께 있어야 해요.", "Still, the employers' group says the bill does not clearly give a way to disprove the claim. A presumption needs that process too."]},
+      {"s": "pro", "t": ["추정의 원칙은 이미 고시와 지침으로 쓰고 있어요. 법에 근거를 두면 기준이 더 안정되고, 치료와 보상도 빨라질 수 있어요.", "This rule is already used through guidelines. Putting it in the law could make it more stable and make care and payment faster."]},
+      {"s": "con", "t": ["빠른 보상도 중요하지만 산재보험기금 부담도 봐야 해요. 과학적인 기준을 먼저 다듬고 법으로 만드는 게 순서라고 생각해요.", "Fast payment matters, but so does the cost to the insurance fund. I think we should improve the scientific standards first, then make the law."]}
+     ],
+     "wrap": ["생각해 볼 질문: 빠른 보상과 정확한 판정, 둘 다 지키려면 법에 어떤 장치가 필요할까요?", "Think about it: What should the law include to make payment both fast and accurate?"]}, "added": "2026-12-14"},
    {"t": ["'노동감독관' 시대 시작 (시행)", "Labor Inspector Act Takes Effect"],
     "b": ["「노동감독관 직무집행법」이 2026년 12월 8일부터 시행돼, '근로감독관'의 이름이 '노동감독관'으로 바뀌었습니다(확정·시행). 지방정부도 권한을 위임받아 30인 미만 사업장을 예방 중심으로 감독하고, 시정하지 않으면 과태료·사법조치를 합니다. 먼저 5개 지방정부 감독관 30명이 내년 4월까지 332곳을 점검합니다.", "A new law for labor inspectors started on Dec 8, 2026. Their name changes from 'work inspector' to 'labor inspector.' Local governments can now check workplaces with fewer than 30 workers, with a focus on prevention. If a company does not fix problems, it can get fines or legal action. First, 30 local inspectors in 5 regions will check 332 workplaces by April 2027."],
     "src": {"name": "환경일보 · 고용노동부 발표 (2026.12.7)", "url": "https://www.hkbs.co.kr/news/articleView.html?idxno=840485"}, "added": "2026-12-08"},
@@ -144,6 +172,9 @@
     "src": {"name": "뉴시스 (2026.7.10)", "url": "https://www.newsis.com/view/NISX20260710_0003703799"}, "added": "2026-11-16"}
   ],
   "talent": [
+   {"t": ["상사 코칭이 도움 된다, 16%뿐", "Only 16% Get Good Coaching"],
+    "b": ["어치버스(Achievers) 연구소가 직장인 3,400여 명을 조사한 결과, 상사에게 효과적인 코칭을 받는다는 답은 16%로 작년(21%)보다 줄었습니다. 상사가 AI 활용을 도와줄 준비가 됐다고 느끼는 직원도 11%뿐이었습니다. 직원 교육만큼 관리자의 코칭 역량을 키우는 일이 급해졌습니다.", "Achievers asked more than 3,400 full-time workers. Only 16% said they get effective coaching from their manager, down from 21% last year. Just 11% feel their manager is ready to help them use AI. Companies need to train managers to coach, not only train employees."],
+    "src": {"name": "HR Dive · Achievers Workforce Institute (2026.12.8)", "url": "https://www.hrdive.com/news/employees-report-little-support-for-learning-even-amid-ai-pressures/876676/"}, "added": "2026-12-14"},
    {"t": ["새 역할은 '내부 직원 재교육'으로", "Reskill Current Staff for New Roles"],
     "b": ["익스프레스·해리스폴이 미국 채용 결정권자 1,006명을 조사한 결과, 76%가 곧 직원 재교육(리스킬링)을 할 계획이라고 답했습니다(2025년 봄 64%). 86%는 새로 생긴 역할에 기존 직원을 재교육하는 쪽을 선호했고, 92%는 신입의 '배우려는 의지'를 매우 중요하게 봤습니다.", "Express and The Harris Poll surveyed 1,006 US hiring decision-makers. 76% plan to reskill workers soon, up from 64% in spring 2025. 86% would rather retrain current staff for new roles, and 92% said a new hire's willingness to learn is very important."],
     "src": {"name": "HR Dive (2026.11.25)", "url": "https://www.hrdive.com/news/employers-expect-new-hires-to-have-a-willingness-to-learn/875747/"}, "added": "2026-11-30"},
@@ -177,6 +208,9 @@
     "src": {"name": "eLearning Industry", "url": "https://elearningindustry.com/fifty-three-percent-struggle-with-ai-what-is-ld-measuring"}, "added": "2026-11-16"}
   ],
   "culture": [
+   {"t": ["'익명' 설문, 믿는 직원은 29%", "Few Trust 'Anonymous' Surveys"],
+    "b": ["서베이몽키 조사에서 미국 직원 중 회사의 익명 설문이 정말 익명이라고 완전히 믿는 사람은 29%뿐이었습니다. 절반 이상은 신원이 드러날까 봐 답을 숨기거나 부드럽게 바꾼다고 했습니다. 누가 결과를 보는지 미리 알리고, 설문 뒤 실제로 행동하는 것이 신뢰의 핵심입니다.", "In a SurveyMonkey study of U.S. workers, only 29% fully believe that anonymous work surveys are really anonymous. More than half hide or soften their answers because they fear being identified. Tell people who will see the results, and then take real action."],
+    "src": {"name": "HR Dive · SurveyMonkey 조사 (2026.12.10)", "url": "https://www.hrdive.com/news/employees-dont-trust-the-anonymity-of-workplace-surveys/876995/"}, "added": "2026-12-14"},
    {"t": ["조직문화 57.5점, 상사·실무자 온도차", "Culture Score 57.5: Bosses vs Staff Gap"],
     "b": ["직장갑질119가 직장인 1,000명에게 조직문화를 평가하게 했더니 평균 57.5점이었고, 25개 항목 중 18개가 60점 이하였습니다. '상명하복' 항목은 상위관리자 69.5점, 중간관리자 52.9점으로 직급에 따라 느끼는 문화가 크게 달랐습니다.", "Workplace Gapjil 119 asked 1,000 workers to rate their work culture. The average score was 57.5 out of 100. 18 of 25 items scored 60 or lower. On 'top-down orders,' senior managers gave 69.5 points, but middle managers gave only 52.9. People at different levels see the same culture very differently."],
     "src": {"name": "경기일보 (2026.12.6)", "url": "https://www.kyeonggi.com/article/20261206580172"}, "added": "2026-12-08"},
